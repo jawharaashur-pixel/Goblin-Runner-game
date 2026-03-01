@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="hud">
+
+  <div class="left">
+
+    <div>Score: <span id="score">0</span></div>
+
+    <div>High: <span id="highScore">0</span></div>
+
+  </div>
+
+  <div class="hint">Space / Tap للقفز</div>
+
+</div>
+
+<canvas id="game"></canvas>
+
+<button id="jumpBtn" aria-label="Jump">JUMP</button>
+
+<button id="musicBtn" aria-label="Music" title="Music">🎵</button>
+
+<audio id="bgm" preload="auto" loop playsinline>
+
+  <source src="https://files.catbox.moe/nixfmu.mp4" type="video/mp4">
+
+</audio>
+
+<div id="overlay" class="hidden">
+
+  <div class="card">
+
+    <div id="overText">Game Over</div>
+
+    <button id="restart">Restart</button>
+
+  </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
